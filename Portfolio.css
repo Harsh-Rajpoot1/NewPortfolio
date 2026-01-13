@@ -1,0 +1,60 @@
+*{
+     font-size: 22px;
+}
+.container{
+    border: 2px solid black;
+    align-items:center;
+    justify-content: center;
+    text-align: center;
+    background-color: rgb(139, 36, 36);
+    padding: 4px;
+    margin: 4px;
+}
+img{
+    border-radius: 50%;
+    background-color: aliceblue;
+}
+.box1{
+      border: 2px solid black;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      justify-content: center;
+      border-radius: 2%;
+      background-color: rgb(139, 36, 36);
+}
+.box2{
+     text-align: center;
+     margin: 2px;
+     padding:2px;
+     display: flex;
+     border: 1px solid black;
+}
+.skill-card{
+     border: 1px solid black;
+
+}
+.box3{
+    border: 2px solid black;
+    margin:1px;
+    padding:2px;
+    align-items: center;
+      text-align: center;
+      justify-content: center;
+      border-radius: 2%;
+}
+.box4{
+      display: flex;
+      text-align: center;
+      margin:1px;
+      padding:2px;
+      border: 2px solid black;
+       border-radius: 2%;
+}
+.box5{
+    border: 1px solid gray;
+    margin:2px;
+    padding:2px;
+    background-color: rgb(186, 180, 180);
+     border-radius: 2%;
+}
